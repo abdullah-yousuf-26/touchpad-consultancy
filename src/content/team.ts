@@ -173,7 +173,7 @@ export const consultants: Consultant[] = [
     role: "Business Development Executive",
 
     // Add his photo path here when available.
-    image: "/assets/team/abu-syed-chowdhury.jpg",
+    image: "/assets/team/abu-syed-chowdhury.png",
 
     summary:
       "Business Development Executive with a background in enterprise software support, banking technology, IT operations, and client support.",
