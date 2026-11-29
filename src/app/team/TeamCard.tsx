@@ -269,12 +269,7 @@ export default function TeamCard({
               className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-transparent"
             />
 
-            <span
-              aria-hidden="true"
-              className="absolute bottom-5 left-5 rounded-full border border-white/25 bg-slate-950/40 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-md"
-            >
-              Hover or tap to explore
-            </span>
+
 
             <button
               ref={frontButton}
@@ -316,7 +311,7 @@ export default function TeamCard({
             </button>
 
             <p className="text-xs font-semibold uppercase tracking-widest text-teal-300">
-              Meet the consultant
+              Expertise Behind Our Work
             </p>
 
             <p className="mt-4 text-2xl font-bold tracking-tight">
