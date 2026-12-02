@@ -165,72 +165,72 @@ export const consultants: Consultant[] = [
 
 
   
-  {
-    slug: "abu-syed-chowdhury",
+  // {
+  //   slug: "abu-syed-chowdhury",
 
-    name: "Md Abu Syed Chowdhury",
+  //   name: "Md Abu Syed Chowdhury",
 
-    role: "Business Development Executive",
+  //   role: "Business Development Executive",
 
-    // Add his photo path here when available.
-    image: "/assets/team/abu-syed-chowdhury.png",
+  //   // Add his photo path here when available.
+  //   image: "/assets/team/abu-syed-chowdhury.png",
 
-    summary:
-      "Business Development Executive with a background in enterprise software support, banking technology, IT operations, and client support.",
+  //   summary:
+  //     "Business Development Executive with a background in enterprise software support, banking technology, IT operations, and client support.",
 
-    biography: [
-      "Md Abu Syed Chowdhury serves as Business Development Executive at TouchPad Consultancy. He brings a technical background spanning enterprise software support, banking systems, database operations, and IT infrastructure.",
+  //   biography: [
+  //     "Md Abu Syed Chowdhury serves as Business Development Executive at TouchPad Consultancy. He brings a technical background spanning enterprise software support, banking systems, database operations, and IT infrastructure.",
 
-      "His experience at Databiz Software Ltd includes supporting Highlights ERP, Bizznes Roots ERP, and FortiBiz ERP. His work covers application troubleshooting, server and workstation administration, Microsoft SQL Server support, data migration, technical documentation, and remote and onsite client assistance.",
+  //     "His experience at Databiz Software Ltd includes supporting Highlights ERP, Bizznes Roots ERP, and FortiBiz ERP. His work covers application troubleshooting, server and workstation administration, Microsoft SQL Server support, data migration, technical documentation, and remote and onsite client assistance.",
 
-      "Previously, he worked in the ICT Wing at Al-Arafah Islami Bank PLC, supporting Core Banking System operations, Internet Banking verification, CIB database reporting, Oracle database operations, and electronic payment systems. He also coordinated with vendors on deployments and upgrades.",
+  //     "Previously, he worked in the ICT Wing at Al-Arafah Islami Bank PLC, supporting Core Banking System operations, Internet Banking verification, CIB database reporting, Oracle database operations, and electronic payment systems. He also coordinated with vendors on deployments and upgrades.",
 
-      "His earlier role as IT Officer at Akhter Group involved computer and software installation, network maintenance, hardware and software troubleshooting, and IT inventory management. This experience gives him a practical understanding of organizational technology needs and service delivery.",
-    ],
+  //     "His earlier role as IT Officer at Akhter Group involved computer and software installation, network maintenance, hardware and software troubleshooting, and IT inventory management. This experience gives him a practical understanding of organizational technology needs and service delivery.",
+  //   ],
 
-    expertise: [
-      "ERP Implementation & Support",
-      "Client Support & Technical Coordination",
-      "IT Infrastructure & System Administration",
-      "Windows Server Administration",
-      "Microsoft SQL Server",
-      "Database Operations",
-      "Data Backup & Recovery",
-      "Core Banking Systems",
-      "Application Troubleshooting",
-      "Technical Documentation",
-    ],
+  //   expertise: [
+  //     "ERP Implementation & Support",
+  //     "Client Support & Technical Coordination",
+  //     "IT Infrastructure & System Administration",
+  //     "Windows Server Administration",
+  //     "Microsoft SQL Server",
+  //     "Database Operations",
+  //     "Data Backup & Recovery",
+  //     "Core Banking Systems",
+  //     "Application Troubleshooting",
+  //     "Technical Documentation",
+  //   ],
 
-    education: [
-      "Bachelor of Science in Electrical & Electronic Engineering — American International University-Bangladesh (AIUB), 2014",
-    ],
+  //   education: [
+  //     "Bachelor of Science in Electrical & Electronic Engineering — American International University-Bangladesh (AIUB), 2014",
+  //   ],
 
-    assignments: [
-      {
-        title: "Enterprise Software & ERP Support",
-        description:
-          "Supported ERP applications, investigated application and database issues, assisted with data migration, and coordinated with developers to resolve software bugs at Databiz Software Ltd.",
-      },
-      {
-        title: "Banking Technology & Operations",
-        description:
-          "Supported core banking operations, Internet Banking verification, database reporting, and BACPS, EFTN, and BACH operations at Al-Arafah Islami Bank PLC.",
-      },
-      {
-        title: "IT Infrastructure & Technical Support",
-        description:
-          "Maintained computers, software, network infrastructure, and IT inventory while troubleshooting hardware, software, and connectivity issues at Akhter Group.",
-      },
-    ],
+  //   assignments: [
+  //     {
+  //       title: "Enterprise Software & ERP Support",
+  //       description:
+  //         "Supported ERP applications, investigated application and database issues, assisted with data migration, and coordinated with developers to resolve software bugs at Databiz Software Ltd.",
+  //     },
+  //     {
+  //       title: "Banking Technology & Operations",
+  //       description:
+  //         "Supported core banking operations, Internet Banking verification, database reporting, and BACPS, EFTN, and BACH operations at Al-Arafah Islami Bank PLC.",
+  //     },
+  //     {
+  //       title: "IT Infrastructure & Technical Support",
+  //       description:
+  //         "Maintained computers, software, network infrastructure, and IT inventory while troubleshooting hardware, software, and connectivity issues at Akhter Group.",
+  //     },
+  //   ],
 
-    // Add professional social links when available.
-    socials: [
-        {
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/in/md-abu-syed-chowdhury-a870253b1/",
-  },
-    ],
-  },
+  //   // Add professional social links when available.
+  //   socials: [
+  //       {
+  //   label: "LinkedIn",
+  //   href: "https://www.linkedin.com/in/md-abu-syed-chowdhury-a870253b1/",
+  // },
+  //   ],
+  // },
 
 
 ];

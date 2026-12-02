@@ -51,7 +51,7 @@ export default function Navbar() {
             />
 
             <Link href="/team" className="hover:text-white transition">
-              Our Team
+              Team
             </Link>
 
             <span
